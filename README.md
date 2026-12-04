@@ -200,6 +200,8 @@ Content published on the Web.
 - [Bitsandbytes](https://github.com/facebookresearch/bitsandbytes) is a lightweight wrapper around CUDA custom functions, in particular 8-bit optimizers and quantization functions.
 - [NNCP](https://bellard.org/nncp/) - An experiment to build a practical lossless data compressor with neural networks. The latest version uses a Transformer model (slower but best ratio). LSTM (faster) is also available.
 
+- [Kerneloom](https://github.com/lab-ambient/kerneloom) - Experimental ONNX sensor-model optimization toolkit using ONNX Runtime, with INT8 and optional FP16 weight-storage candidates, quality/resource budgets, and reproducible evaluation reports.
+
 ### Frameworks
 
 ### Paper Implementations
