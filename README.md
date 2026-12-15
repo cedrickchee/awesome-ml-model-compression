@@ -133,6 +133,7 @@ An awesome style list that curates the best machine learning model compression a
 - [FitNets: Hints for Thin Deep Nets](https://arxiv.org/abs/1412.6550)
 - [MobileID: Face Model Compression by Distilling Knowledge from Neurons](https://www.aaai.org/ocs/index.php/AAAI/AAAI16/paper/view/11977)
 - [Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer](https://arxiv.org/abs/1612.03928)
+- [Knowledge Cascade: Reverse Knowledge Distillation on Nonparametric Multivariate Functional Estimation](https://jmlr.org/papers/v27/23-0359.html)
 
 ### Low Rank Approximation
 
